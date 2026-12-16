@@ -57,3 +57,9 @@ Known issues:
 
 The full list is in `KNOWN-ISSUES.md` inside the release zip. Bug reports are
 welcome in [Issues](https://github.com/gastevens/your-cypher-grid-zero/issues).
+
+## License
+
+The [MIT License](LICENSE) covers all original work in Cypher Grid Zero, including the source and compiled code, tools, artwork, puzzles, story, music, text, screenshots and documentation.
+
+[GB Studio](licenses/GB-Studio-MIT.txt), [GBVM](licenses/GBVM-MIT.txt), [GBDK](licenses/GBDK-GPL-2.0-linking-exception.txt), [ModRetro starter art](licenses/ModRetro-Starter-Art-MIT.txt) and the [GB Studio browser player and binjgb](licenses/GB-Studio-Web-MIT.txt) retain their own licenses.
